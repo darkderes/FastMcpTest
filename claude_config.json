@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "tutorial-mcp": {
+      "command": "F:\\Proyectos Python\\FastMcpTest\\.venv\\Scripts\\python.exe",
+      "args": [
+        "F:\\Proyectos Python\\FastMcpTest\\server.py"
+      ]
+    }
+  }
+}
